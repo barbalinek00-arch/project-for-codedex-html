@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sushi World</title>
+    <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #fdf6f0;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      text-align: center;
+      background-color: #ffb6b9;
+      padding: 20px;
+    }
+    header img {
+      width: 100px;
+      border-radius: 50%;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    main {
+      padding: 20px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    article {
+      background-color: #fff;
+      border-radius: 12px;
+      padding: 15px;
+      margin: 15px 0;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+    article img {
+      width: 150px;
+      border-radius: 10px;
+      float: right;
+      margin-left: 15px;
+    }
+    form {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      max-width: 600px;
+      margin: auto;
+    }
+    label {
+      display: block;
+      margin: 8px 0 4px;
+      font-weight: 500;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    input[type="submit"] {
+      background-color: #ffb6b9;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+    input[type="submit"]:hover {
+      background-color: #ffa1a4;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #ffb6b9;
+      color: #333;
+      margin-top: 40px;
+    }
+    h1, h2, h3 {
+      color: #444;
+    }
+    em {
+      color: #888;
+    }
+  </style>
+  </head>
+  
+  <body>
+  <header>
+    <img id="header-img" src="https://cdn-icons-png.flaticon.com/512/5572/5572946.png" alt="logo" />
+    <h1>Sushi World</h1>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#order-form">Order Form</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="menu">
+      <h2>Menu</h2>
+
+      <article>
+        <img src="https://www.thevegspace.co.uk/wp-content/uploads/2018/02/FV-Insta-8.jpg" alt="Sushi set 1" />
+        <h3>Sushi set 1</h3>
+        <p>6pc avocado maki, 6pc cucumber maki, 4pc Vegi California. <em>$12.50</em></p>
+      </article>
+
+      <article>
+        <img src="https://www.sushipocernice.cz/imagebank/50246466/370/370/crop/_dsc8011.jpg" alt="Sushi set 2" />
+        <h3>Sushi set 2</h3>
+        <p>6pc salmon maki, 6pc shrimp maki, 6pc California maku. <em>$15.00</em></p>
+      </article>
+
+      <article>
+        <img src="https://cdn.relaxdays.com/media/catalog/product/cache/da78658a64c21a2e667cddbd22099f2e/1/0/10039622_0_6_d2533ed4590c2c30354dafb8b1236af3.jpg" alt="Sushi set 3" />
+        <h3>Sushi set 3</h3>
+        <p>3pc salmon nigiri, 4pc Asia roll, 6pc salmon maki, 4pc Chicago roll . <em>$18.00</em></p>
+      </article>
+
+      <article>
+        <img src="https://regi.sushisei.hu/en/wp-content/uploads/sites/4/2019/04/mochi-ice-creams-mochi-ice-cream-13892266-500-333.jpg" alt="mochi" />
+        <h3>mochi</h3>
+        <p>3pc mochi - typical Japanese dessert. <em>$5.00</em></p>
+      </article>
+    </section>
+
+    <section id="order-form">
+      <h2>Place Your Order</h2>
+      <form>
+        <label for="Sushi set 1">Sushi set 1 (qty)</label>
+        <input type="number" id="set1" name="set1" min="0" value="0" />
+
+        <label for="Sushi set 2">Sushi set 2 (qty)</label>
+        <input type="number" id="set2" name="set1" min="0" value="0" />
+
+        <label for="Sushi set 3">Sushi set 3 (qty)</label>
+        <input type="number" id="set3" name="set3" min="0" value="0" />
+
+        <label for="mochi">mochi (qty)</label>
+        <input type="number" id="mochi" name="mochi" min="0" value="0" />
+
+        <h3>Add-ons</h3>
+        <label><input type="checkbox" name="addon" value="drink" /> Fresh Lemonade (+$2)</label>
+        <label><input type="checkbox" name="addon" value="soup" /> Small Soup (+$3)</label>
+
+        <h3>Choose your dining option:</h3>
+        <label><input type="radio" name="dining" value="dine-in" /> Dine In</label>
+        <label><input type="radio" name="dining" value="takeout" /> Take Out</label>
+
+        <label for="requests">Special Requests</label>
+        <textarea id="requests" name="requests" rows="3" placeholder="E.g. different type of fish, etc..."></textarea>
+
+        <input type="submit" value="Go To Checkout" />
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with love by <strong>barbalinek00-arch</strong> 💕</p>
+  </footer>
+</body>
+</html>
